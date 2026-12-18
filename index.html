@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PT Cakra Bumi Perkasa — Heavy Equipment &amp; Construction Services</title>
+  <link rel="icon" type="image/jpeg" href="./src/img/logo-cakra-bumi-perkasa.jpg">
+  <meta name="description"
+    content="PT Cakra Bumi Perkasa — Heavy Equipment &amp; Construction Services. Sewa alat berat &amp; konstruksi siap proyek tepat waktu, armada terawat, operator berpengalaman, dukungan mobilisasi 24 jam.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./dist/output.css">
+</head>
+
+<body class="site-body bg-white text-ink font-sans leading-relaxed antialiased">
+
+  <!-- ============ HEADER / NAVIGASI ============ -->
+  <header id="header"
+    class="site-header sticky top-0 z-50 bg-navy-900/92 backdrop-blur-[10px] border-b border-white/[0.06] transition-shadow duration-200">
+    <div class="w-full max-w-[1180px] mx-auto px-5 flex items-center justify-between h-[72px]">
+      <a href="#beranda" class="brand flex items-center gap-2.5 min-w-0" aria-label="PT Cakra Bumi Perkasa">
+        <img src="./src/img/logo-cakra-bumi-perkasa.jpg" alt="Logo PT Cakra Bumi Perkasa"
+          class="w-11 h-11 shrink-0 rounded-full bg-white object-contain p-0.5 ring-2 ring-brand-yellow/60">
+        <span class="flex flex-col min-w-0 leading-[1.15] text-white">
+          <strong class="text-[0.88rem] sm:text-[0.95rem] font-extrabold tracking-[0.01em] truncate">PT CAKRA BUMI
+            PERKASA</strong>
+          <small
+            class="text-[0.58rem] sm:text-[0.65rem] text-[#9fb0c8] tracking-[0.04em] sm:tracking-[0.06em] uppercase truncate">HEAVY
+            EQUIPMENT &amp; CONSTRUCTION SERVICES</small>
+        </span>
+      </a>
+
+      <nav id="nav" data-open="false" aria-label="Navigasi utama"
+        class="site-nav fixed md:static inset-[72px_0_auto_0] md:inset-auto flex flex-col md:flex-row items-stretch md:items-center gap-0 md:gap-[26px] bg-navy-800 md:bg-transparent px-5 pt-2.5 pb-[22px] md:p-0 border-b border-white/[0.08] md:border-b-0 max-h-[calc(100dvh-72px)] md:max-h-none overflow-y-auto md:overflow-visible transition-all duration-200 -translate-y-3 md:translate-y-0 opacity-0 md:opacity-100 pointer-events-none md:pointer-events-auto data-[open=true]:translate-y-0 data-[open=true]:opacity-100 data-[open=true]:pointer-events-auto">
+        <a href="#beranda" data-nav-link data-active="true" aria-current="location"
+          class="text-[#cdd8e8] text-base md:text-[0.92rem] font-medium py-3.5 px-1 md:p-0 border-b border-white/[0.07] md:border-b-0 transition-colors duration-200 hover:text-white data-[active=true]:text-brand-yellow">Beranda</a>
+        <a href="#tentang-kami" data-nav-link data-active="false"
+          class="text-[#cdd8e8] text-base md:text-[0.92rem] font-medium py-3.5 px-1 md:p-0 border-b border-white/[0.07] md:border-b-0 transition-colors duration-200 hover:text-white data-[active=true]:text-brand-yellow">Tentang Kami</a>
+        <a href="#katalog" data-nav-link data-active="false"
+          class="text-[#cdd8e8] text-base md:text-[0.92rem] font-medium py-3.5 px-1 md:p-0 border-b border-white/[0.07] md:border-b-0 transition-colors duration-200 hover:text-white data-[active=true]:text-brand-yellow">Katalog
+          Alat</a>
+        <a href="#sewa" data-nav-link data-active="false"
+          class="text-[#cdd8e8] text-base md:text-[0.92rem] font-medium py-3.5 px-1 md:p-0 border-b border-white/[0.07] md:border-b-0 transition-colors duration-200 hover:text-white data-[active=true]:text-brand-yellow">Sewa
+          Alat</a>
+        <a href="#layanan" data-nav-link data-active="false"
+          class="text-[#cdd8e8] text-base md:text-[0.92rem] font-medium py-3.5 px-1 md:p-0 border-b border-white/[0.07] md:border-b-0 transition-colors duration-200 hover:text-white data-[active=true]:text-brand-yellow">Layanan</a>
+        <a href="#keunggulan" data-nav-link data-active="false"
+          class="text-[#cdd8e8] text-base md:text-[0.92rem] font-medium py-3.5 px-1 md:p-0 border-b border-white/[0.07] md:border-b-0 transition-colors duration-200 hover:text-white data-[active=true]:text-brand-yellow">Keunggulan</a>
+        <a href="#faq" data-nav-link data-active="false"
+          class="text-[#cdd8e8] text-base md:text-[0.92rem] font-medium py-3.5 px-1 md:p-0 border-b border-white/[0.07] md:border-b-0 transition-colors duration-200 hover:text-white data-[active=true]:text-brand-yellow">FAQ</a>
+        <a href="#kontak"
+          class="bg-brand-yellow text-navy-900 px-[18px] py-[9px] rounded-full font-bold text-base md:text-[0.92rem] mt-3.5 md:mt-0 text-center transition-colors duration-200 hover:bg-brand-yellow-dark">Hubungi
+          Kami</a>
+      </nav>
+
+      <button id="navToggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="nav"
+        class="group flex md:hidden flex-col gap-[5px] bg-transparent border-0 cursor-pointer p-2">
+        <span
+          class="w-6 h-[2.5px] bg-white rounded-[2px] transition duration-250 group-aria-[expanded=true]:translate-y-[7.5px] group-aria-[expanded=true]:rotate-45"></span>
+        <span
+          class="w-6 h-[2.5px] bg-white rounded-[2px] transition duration-250 group-aria-[expanded=true]:opacity-0"></span>
+        <span
+          class="w-6 h-[2.5px] bg-white rounded-[2px] transition duration-250 group-aria-[expanded=true]:-translate-y-[7.5px] group-aria-[expanded=true]:-rotate-45"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO SECTION ============ -->
+    <section id="beranda" class="hero-section bg-hero-gradient text-white py-12 pb-16 md:pt-[72px] md:pb-[84px]">
+      <div
+        class="hero-grid w-full max-w-[1180px] mx-auto px-5 grid grid-cols-1 md:grid-cols-[1.05fr_0.95fr] gap-10 lg:gap-[54px] items-center">
+        <div class="hero-copy">
+          <span
+            class="inline-block bg-brand-yellow/[0.14] border border-brand-yellow/40 text-brand-yellow text-[0.8rem] font-semibold px-[15px] py-[7px] rounded-full mb-5">
+            <span aria-hidden="true">✦</span> MITRA KONSTRUKSI TERPERCAYA
+          </span>
+          <h1 class="text-[clamp(1.9rem,4.4vw,3.05rem)] leading-[1.13] font-extrabold m-0 mb-[18px] tracking-[-0.02em]">
+            Sewa Alat Berat &amp; Layanan Konstruksi Siap Proyek Tepat Waktu
+          </h1>
+          <p class="text-[#c3cfe0] text-[1.02rem] max-w-[48ch] m-0 mb-7">
+            <strong>PT Cakra Bumi Perkasa</strong> adalah perusahaan lokal yang kuat dan terpercaya di bidang
+            penyewaan alat berat serta layanan konstruksi. Kami mendukung kelancaran proyek infrastruktur,
+            gedung, dan kawasan industri dengan armada terawat, operator bersertifikat, serta dukungan mobilisasi 24
+            jam.
+          </p>
+
+          <div class="hero-actions flex flex-wrap gap-2.5 min-[521px]:gap-3.5 mb-[42px]">
+            <a class="inline-flex items-center justify-center gap-2 w-full min-[521px]:w-auto flex-auto md:flex-initial px-[22px] py-[13px] rounded-full font-bold text-[0.95rem] border-[1.5px] border-transparent bg-brand-yellow text-navy-900 shadow-wa-btn transition duration-150 hover:-translate-y-0.5 hover:bg-brand-yellow-dark whitespace-nowrap"
+              href="https://wa.me/6287814110611?text=Halo%20PT%20Cakra%20Bumi%20Perkasa%2C%20saya%20ingin%20bertanya%20mengenai%20sewa%20alat%20berat."
+              target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                <path fill="currentColor"
+                  d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 1.67c2.2 0 4.27.86 5.82 2.42a8.2 8.2 0 0 1 2.42 5.82c0 4.54-3.7 8.24-8.25 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.39c0-4.54 3.7-8.24 8.25-8.24Zm-3.6 4.4c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1s.9 2.43 1.03 2.6c.13.17 1.78 2.72 4.32 3.81.6.26 1.07.42 1.44.53.6.19 1.15.16 1.58.1.48-.07 1.48-.6 1.69-1.19.21-.58.21-1.08.15-1.19-.06-.11-.23-.17-.48-.29-.25-.13-1.48-.73-1.71-.81-.23-.09-.4-.13-.56.12-.17.25-.65.81-.79.98-.15.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.24-.75-.67-1.25-1.49-1.4-1.74-.15-.25-.02-.39.11-.51.11-.11.25-.29.38-.44.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.36-.77-1.86-.2-.49-.41-.42-.56-.43h-.48Z">
+                </path>
+              </svg>
+              Hubungi via WhatsApp
+            </a>
+            <a class="inline-flex items-center justify-center gap-2 w-full min-[521px]:w-auto flex-auto md:flex-initial px-[22px] py-[13px] rounded-full font-bold text-[0.95rem] border-[1.5px] border-white/35 bg-transparent text-white transition duration-150 hover:-translate-y-0.5 hover:bg-white/10 whitespace-nowrap"
+              href="mailto:bioantariksa30@gmail.com?subject=Permintaan%20Penawaran%20Sewa%20Alat%20Berat%20-%20PT%20Cakra%20Bumi%20Perkasa">
+              ✉️ Kirim Email Penawaran
+            </a>
+            <a class="inline-flex items-center justify-center gap-2 w-full min-[521px]:w-auto flex-auto md:flex-initial px-[22px] py-[13px] rounded-full font-bold text-[0.95rem] border-[1.5px] border-white/20 bg-white/5 text-white transition duration-150 hover:-translate-y-0.5 hover:bg-white/15 whitespace-nowrap"
+              href="#katalog">
+              Lihat Katalog Alat
+            </a>
+          </div>
+
+          <div class="hero-stats flex flex-wrap gap-5 min-[521px]:gap-[26px] md:gap-10">
+            <div class="flex flex-col">
+              <strong class="text-[1.4rem] min-[521px]:text-[1.7rem] font-extrabold text-white">120+</strong>
+              <span class="text-[0.85rem] text-[#9fb0c8]">Alat Berat</span>
+            </div>
+            <div class="flex flex-col">
+              <strong class="text-[1.4rem] min-[521px]:text-[1.7rem] font-extrabold text-white">98%</strong>
+              <span class="text-[0.85rem] text-[#9fb0c8]">Kepuasan Pelanggan</span>
+            </div>
+            <div class="flex flex-col">
+              <strong class="text-[1.4rem] min-[521px]:text-[1.7rem] font-extrabold text-white">24 Jam</strong>
+              <span class="text-[0.85rem] text-[#9fb0c8]">Dukungan Support</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual relative">
+          <div class="hero-image-frame">
+            <img src="./src/img/hero-excavator.jpg" alt="Excavator bekerja di lokasi proyek konstruksi"
+              class="w-full block rounded-2xl shadow-card-md aspect-[4/3] object-cover">
+          </div>
+          <div
+            class="static md:absolute md:-right-1.5 md:-bottom-[22px] mt-4 md:mt-0 flex gap-[11px] items-start bg-white text-ink px-[18px] py-3.5 rounded-[14px] shadow-card-md md:max-w-[260px]">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#16a34a] mt-1.5 shrink-0 shadow-[0_0_0_4px_rgba(22,163,74,0.18)]"
+              aria-hidden="true"></span>
+            <div>
+              <strong class="block text-[0.86rem]">Mobilisasi Siap</strong>
+              <p class="mt-0.5 mb-0 text-[0.78rem] text-muted leading-[1.45]">Unit siap kirim ke seluruh Jabodetabek
+                &amp; Pulau Jawa.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TENTANG KAMI ============ -->
+    <section id="tentang-kami" class="py-14 md:py-[76px] bg-white">
+      <div class="w-full max-w-[1180px] mx-auto px-5">
+        <div class="grid grid-cols-1 lg:grid-cols-[0.78fr_1.22fr] gap-10 lg:gap-[70px] items-center">
+          <div class="relative max-w-[430px] mx-auto lg:mx-0 w-full">
+            <div
+              class="relative overflow-hidden rounded-2xl border border-line bg-bg-light aspect-[4/5] shadow-card-md">
+              <img src="./src/img/founder-bio-antariksa.JPEG"
+                alt="Foto profil placeholder untuk Founder PT Cakra Bumi Perkasa, Bio Antariksa"
+                class="block h-full w-full object-cover">
+              <span
+                class="absolute bottom-4 left-4 bg-navy-900/92 text-white px-4 py-2.5 rounded-lg text-[0.76rem] font-bold tracking-[0.04em] uppercase">
+                Founder
+              </span>
+            </div>
+            <div
+              class="absolute -bottom-5 -right-2 md:-right-5 bg-brand-yellow text-navy-900 px-5 py-4 rounded-xl shadow-card-sm">
+              <strong class="block text-[1.05rem] font-extrabold">Bio Antariksa</strong>
+              <span class="block text-[0.76rem] font-semibold">Pendiri Perusahaan</span>
+            </div>
+          </div>
+
+          <div>
+            <span
+              class="inline-block text-brand-yellow-dark font-bold text-[0.8rem] tracking-[0.08em] uppercase mb-2.5">Tentang
+              Kami</span>
+            <h2
+              class="text-[clamp(1.5rem,3vw,2.15rem)] font-extrabold tracking-[-0.02em] m-0 mb-5 leading-[1.2]">
+              Sejarah Berdirinya PT Cakra Bumi Perkasa
+            </h2>
+            <div class="text-muted text-[0.94rem] leading-[1.8] space-y-4">
+              <p class="m-0">
+                PT Cakra Bumi Perkasa didirikan oleh <strong class="text-ink">Bio Antariksa</strong>
+                dengan keyakinan bahwa pembangunan Indonesia membutuhkan mitra yang dapat dipercaya,
+                responsif, dan siap mendukung kebutuhan proyek di lapangan.
+              </p>
+              <p class="m-0">
+                Perjalanan perusahaan berawal dari gagasan untuk menyediakan layanan penyewaan alat berat
+                yang tidak hanya mengutamakan ketersediaan unit, tetapi juga keselamatan, kualitas perawatan,
+                ketepatan mobilisasi, serta dukungan operator berpengalaman. Dari fondasi tersebut, PT Cakra Bumi
+                Perkasa berkembang sebagai penyedia solusi heavy equipment dan construction services bagi berbagai
+                kebutuhan infrastruktur, gedung, industri, dan pembangunan daerah.
+              </p>
+              <p class="m-0">
+                Hingga kini, kami terus membangun kepercayaan melalui pelayanan yang profesional, administrasi yang
+                tertib, armada yang terawat, dan komitmen untuk menyelesaikan setiap pekerjaan tepat waktu. Bagi kami,
+                pertumbuhan perusahaan bukan hanya tentang bertambahnya jumlah unit, melainkan tentang semakin kokohnya
+                integritas dan kontribusi yang diberikan kepada setiap mitra proyek.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 min-[521px]:grid-cols-3 gap-3 mt-7">
+              <div class="border border-line rounded-xl p-4">
+                <strong class="block text-navy-900 text-[1.05rem] mb-1">Profesional</strong>
+                <span class="text-[0.78rem] text-muted">Pelayanan dan kerja lapangan berstandar</span>
+              </div>
+              <div class="border border-line rounded-xl p-4">
+                <strong class="block text-navy-900 text-[1.05rem] mb-1">Terpercaya</strong>
+                <span class="text-[0.78rem] text-muted">Komitmen pada kualitas dan kepuasan</span>
+              </div>
+              <div class="border border-line rounded-xl p-4">
+                <strong class="block text-navy-900 text-[1.05rem] mb-1">Responsif</strong>
+                <span class="text-[0.78rem] text-muted">Siap membantu kebutuhan proyek</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KATALOG ============ -->
+    <section id="katalog" class="catalog-section py-14 md:py-[76px] bg-bg-light">
+      <div class="w-full max-w-[1180px] mx-auto px-5">
+        <div class="flex flex-col md:flex-row items-start md:items-end justify-between gap-6 mb-[30px]">
+          <div>
+            <span
+              class="inline-block text-brand-yellow-dark font-bold text-[0.8rem] tracking-[0.08em] uppercase mb-2.5">Katalog
+              Armada</span>
+            <h2 class="text-[clamp(1.5rem,3vw,2.15rem)] font-extrabold tracking-[-0.02em] m-0 mb-3 leading-[1.2]">
+              Peralatan Konstruksi &amp; Alat Berat</h2>
+            <p class="text-muted m-0 max-w-[52ch]">Pilih kategori alat dan bandingkan tarif sewa harian atau paket
+              bulanan proyek.</p>
+          </div>
+          <label class="flex items-center gap-2 text-[0.85rem] text-muted whitespace-nowrap">
+            <span>Urutkan:</span>
+            <select id="sortSelect" aria-label="Urutkan katalog"
+              class="font-sans text-[0.85rem] font-semibold px-3.5 py-[9px] rounded-full border-[1.5px] border-line bg-white text-ink cursor-pointer">
+              <option value="populer">Terfavorit</option>
+              <option value="murah">Harga: Rendah – Tinggi</option>
+              <option value="mahal">Harga: Tinggi – Rendah</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="flex flex-wrap gap-2 min-[521px]:gap-2.5 mb-7" id="filters" role="tablist"
+          aria-label="Filter kategori">
+          <button type="button" role="tab" aria-selected="true" data-active="true" data-filter="semua"
+            class="chip font-sans text-[0.8rem] min-[521px]:text-[0.85rem] font-semibold px-3.5 py-2 min-[521px]:px-[18px] min-[521px]:py-[9px] rounded-full border-[1.5px] border-line bg-white text-[#46566e] cursor-pointer transition-all duration-200 hover:border-navy-600 data-[active=true]:bg-navy-900 data-[active=true]:border-navy-900 data-[active=true]:text-white">Semua</button>
+          <button type="button" role="tab" aria-selected="false" data-active="false" data-filter="alat-berat"
+            class="chip font-sans text-[0.8rem] min-[521px]:text-[0.85rem] font-semibold px-3.5 py-2 min-[521px]:px-[18px] min-[521px]:py-[9px] rounded-full border-[1.5px] border-line bg-white text-[#46566e] cursor-pointer transition-all duration-200 hover:border-navy-600 data-[active=true]:bg-navy-900 data-[active=true]:border-navy-900 data-[active=true]:text-white">Alat
+            Berat</button>
+          <button type="button" role="tab" aria-selected="false" data-active="false" data-filter="pemadatan"
+            class="chip font-sans text-[0.8rem] min-[521px]:text-[0.85rem] font-semibold px-3.5 py-2 min-[521px]:px-[18px] min-[521px]:py-[9px] rounded-full border-[1.5px] border-line bg-white text-[#46566e] cursor-pointer transition-all duration-200 hover:border-navy-600 data-[active=true]:bg-navy-900 data-[active=true]:border-navy-900 data-[active=true]:text-white">Pemadatan
+            &amp; Roller</button>
+          <button type="button" role="tab" aria-selected="false" data-active="false" data-filter="konstruksi"
+            class="chip font-sans text-[0.8rem] min-[521px]:text-[0.85rem] font-semibold px-3.5 py-2 min-[521px]:px-[18px] min-[521px]:py-[9px] rounded-full border-[1.5px] border-line bg-white text-[#46566e] cursor-pointer transition-all duration-200 hover:border-navy-600 data-[active=true]:bg-navy-900 data-[active=true]:border-navy-900 data-[active=true]:text-white">Alat
+            Konstruksi</button>
+          <button type="button" role="tab" aria-selected="false" data-active="false" data-filter="angkat"
+            class="chip font-sans text-[0.8rem] min-[521px]:text-[0.85rem] font-semibold px-3.5 py-2 min-[521px]:px-[18px] min-[521px]:py-[9px] rounded-full border-[1.5px] border-line bg-white text-[#46566e] cursor-pointer transition-all duration-200 hover:border-navy-600 data-[active=true]:bg-navy-900 data-[active=true]:border-navy-900 data-[active=true]:text-white">Angkat
+            &amp; Mobilisasi</button>
+          <button type="button" role="tab" aria-selected="false" data-active="false" data-filter="support"
+            class="chip font-sans text-[0.8rem] min-[521px]:text-[0.85rem] font-semibold px-3.5 py-2 min-[521px]:px-[18px] min-[521px]:py-[9px] rounded-full border-[1.5px] border-line bg-white text-[#46566e] cursor-pointer transition-all duration-200 hover:border-navy-600 data-[active=true]:bg-navy-900 data-[active=true]:border-navy-900 data-[active=true]:text-white">Support
+            &amp; Genset</button>
+        </div>
+
+        <div id="catalogGrid" class="grid grid-cols-1 min-[521px]:grid-cols-2 lg:grid-cols-3 gap-[22px]">
+          <!-- Kartu produk dibuat dari src/js/script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INSPEKSI / SEWA ============ -->
+    <section id="sewa" class="inspection-section py-14 md:py-[76px]">
+      <div class="w-full max-w-[1180px] mx-auto px-5 grid grid-cols-1 lg:grid-cols-2 gap-9 lg:gap-14 items-center">
+        <div class="grid grid-cols-2 md:grid-cols-[1.4fr_1fr] gap-4">
+          <div class="rounded-2xl overflow-hidden shadow-card-sm">
+            <img src="./src/img/armada-yard.jpg" alt="Armada alat berat PT Cakra Bumi Perkasa"
+              class="w-full h-full object-cover aspect-[4/3] block">
+          </div>
+          <div class="rounded-2xl overflow-hidden shadow-card-sm">
+            <img src="./src/img/operator-alat-berat.jpg" alt="Operator profesional menjalankan alat berat"
+              class="w-full h-full object-cover aspect-[3/4] block">
+          </div>
+        </div>
+
+        <div>
+          <span
+            class="inline-block text-brand-yellow-dark font-bold text-[0.8rem] tracking-[0.08em] uppercase mb-2.5">Jaminan
+            Kualitas</span>
+          <h2 class="text-[clamp(1.5rem,3vw,2.15rem)] font-extrabold tracking-[-0.02em] m-0 mb-3 leading-[1.2]">Inspeksi
+            Ketat Sebelum Unit Keluar Yard</h2>
+          <p class="text-muted m-0 mb-4">
+            Kami memahami setiap jam downtime di proyek berdampak langsung pada biaya dan
+            timeline Anda. Karena itu, seluruh armada menjalani proses inspeksi berkala,
+            perawatan preventif, dan pemeriksaan unit pengganti sebelum dikirim.
+          </p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
+            <div class="flex gap-3 p-4 bg-bg-light border border-line rounded-[10px]">
+              <span class="text-[1.3rem] leading-none" aria-hidden="true">✅</span>
+              <div>
+                <strong class="block text-[0.9rem] mb-[3px]">Legalitas Lengkap</strong>
+                <p class="m-0 text-[0.8rem] text-muted leading-[1.45]">Dokumen unit sudah lengkap termasuk surat-surat
+                  resmi.</p>
+              </div>
+            </div>
+            <div class="flex gap-3 p-4 bg-bg-light border border-line rounded-[10px]">
+              <span class="text-[1.3rem] leading-none" aria-hidden="true">🛠️</span>
+              <div>
+                <strong class="block text-[0.9rem] mb-[3px]">Garansi Unit Pengganti</strong>
+                <p class="m-0 text-[0.8rem] text-muted leading-[1.45]">Unit pengganti tersedia bila terjadi kendala tak
+                  terduga di lapangan.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LAYANAN / KEUNGGULAN ============ -->
+    <section id="layanan" class="services-section py-14 md:py-[76px] bg-navy-900 text-white">
+      <div class="w-full max-w-[1180px] mx-auto px-5">
+        <span class="inline-block text-brand-yellow font-bold text-[0.8rem] tracking-[0.08em] uppercase mb-2.5">Layanan Kami</span>
+        <h2
+          class="text-[clamp(1.5rem,3vw,2.15rem)] font-extrabold tracking-[-0.02em] m-0 mb-3 leading-[1.2] text-white">
+          Layanan Menyeluruh untuk Proyek Anda</h2>
+        <p class="section-intro text-[#a9b7cc] max-w-[58ch]">Dukungan praktis untuk menjaga operasional proyek tetap berjalan, dari pemilihan unit hingga mobilisasi.</p>
+
+        <div class="grid grid-cols-1 min-[521px]:grid-cols-2 lg:grid-cols-4 gap-5 mt-[34px]">
+          <article
+            class="bg-white/5 border border-white/10 rounded-2xl p-6 transition duration-200 hover:bg-white/[0.09] hover:-translate-y-1">
+            <span class="grid place-items-center w-[46px] h-[46px] rounded-xl bg-brand-yellow/[0.16] text-[1.3rem] mb-4"
+              aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 7h11v10H3zM14 11h4l3 3v3h-7zM7 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM18 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/>
+              </svg>
+            </span>
+            <h3 class="text-base m-0 mb-2 font-bold text-white">Mobilisasi &amp; Demobilisasi</h3>
+            <p class="m-0 text-[0.85rem] text-[#a9b7cc] leading-[1.55]">Pengiriman unit dan pengangkutan alat berat
+              langsung ke lokasi proyek Anda.</p>
+          </article>
+          <article
+            class="bg-white/5 border border-white/10 rounded-2xl p-6 transition duration-200 hover:bg-white/[0.09] hover:-translate-y-1">
+            <span class="grid place-items-center w-[46px] h-[46px] rounded-xl bg-brand-yellow/[0.16] text-[1.3rem] mb-4"
+              aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 20v-1a7 7 0 0 1 14 0v1M8 9a4 4 0 1 0 8 0 4 4 0 0 0-8 0ZM17 4l3 3M18 3l2 2"/>
+              </svg>
+            </span>
+            <h3 class="text-base m-0 mb-2 font-bold text-white">Operator Berpengalaman</h3>
+            <p class="m-0 text-[0.85rem] text-[#a9b7cc] leading-[1.55]">Operator bersertifikat siap menjalankan alat
+              berat dengan aman dan efisien.</p>
+          </article>
+          <article
+            class="bg-white/5 border border-white/10 rounded-2xl p-6 transition duration-200 hover:bg-white/[0.09] hover:-translate-y-1">
+            <span class="grid place-items-center w-[46px] h-[46px] rounded-xl bg-brand-yellow/[0.16] text-[1.3rem] mb-4"
+              aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5M9 2h6M12 2v3"/>
+              </svg>
+            </span>
+            <h3 class="text-base m-0 mb-2 font-bold text-white">Pemesanan Mudah via WhatsApp</h3>
+            <p class="m-0 text-[0.85rem] text-[#a9b7cc] leading-[1.55]">Pemesanan cepat dan mudah langsung melalui
+              WhatsApp tanpa proses berbelit.</p>
+          </article>
+          <article
+            class="bg-white/5 border border-white/10 rounded-2xl p-6 transition duration-200 hover:bg-white/[0.09] hover:-translate-y-1">
+            <span class="grid place-items-center w-[46px] h-[46px] rounded-xl bg-brand-yellow/[0.16] text-[1.3rem] mb-4"
+              aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h7"/>
+              </svg>
+            </span>
+            <h3 class="text-base m-0 mb-2 font-bold text-white">Faktur Pajak &amp; Kontrak RSE</h3>
+            <p class="m-0 text-[0.85rem] text-[#a9b7cc] leading-[1.55]">Dokumen lengkap untuk kebutuhan perusahaan,
+              mulai kontrak hingga faktur pajak.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KEUNGGULAN ============ -->
+    <section id="keunggulan" class="advantages-section py-14 md:py-[76px]">
+      <div class="w-full max-w-[1180px] mx-auto px-5">
+        <div class="section-heading">
+          <span class="section-kicker">Dibangun untuk Diandalkan</span>
+          <h2>Partner Andal di Setiap Tahap Proyek</h2>
+          <p>Perencanaan yang matang dan dukungan lapangan membantu pekerjaan berjalan lebih lancar dan terukur.</p>
+        </div>
+        <div class="advantages-grid">
+          <article class="advantage-card">
+            <span class="advantage-icon" aria-hidden="true">01</span>
+            <h3>Armada Terawat</h3>
+            <p>Unit menjalani perawatan preventif dan inspeksi berkala sebelum dikirim ke lokasi.</p>
+          </article>
+          <article class="advantage-card">
+            <span class="advantage-icon" aria-hidden="true">02</span>
+            <h3>Operator Berpengalaman</h3>
+            <p>Operator bersertifikat siap bekerja dengan fokus pada keselamatan dan efisiensi.</p>
+          </article>
+          <article class="advantage-card">
+            <span class="advantage-icon" aria-hidden="true">03</span>
+            <h3>Mobilisasi Responsif</h3>
+            <p>Dukungan mobilisasi 24 jam untuk kebutuhan proyek di Jabodetabek dan Pulau Jawa.</p>
+          </article>
+          <article class="advantage-card">
+            <span class="advantage-icon" aria-hidden="true">04</span>
+            <h3>Dukungan Unit Pengganti</h3>
+            <p>Unit pengganti tersedia bila terjadi kendala tak terduga di lapangan.</p>
+          </article>
+          <article class="advantage-card">
+            <span class="advantage-icon" aria-hidden="true">05</span>
+            <h3>Administrasi Lengkap</h3>
+            <p>Dokumen unit dan kebutuhan administrasi perusahaan dapat didukung dengan lengkap.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section id="faq" class="py-14 md:py-[76px] bg-bg-light">
+      <div class="w-full max-w-[860px] mx-auto px-5">
+        <div class="flex flex-col items-center text-center gap-2 mb-[30px]">
+          <span
+            class="inline-block text-brand-yellow-dark font-bold text-[0.8rem] tracking-[0.08em] uppercase mb-1">FAQ</span>
+          <h2 class="text-[clamp(1.5rem,3vw,2.15rem)] font-extrabold tracking-[-0.02em] m-0 leading-[1.2]">Pertanyaan
+            Umum Sewa Alat Proyek</h2>
+        </div>
+
+        <div id="faqList" class="mt-2 flex flex-col gap-3.5">
+          <div class="faq-item group bg-white border border-line rounded-[10px] overflow-hidden" data-open="false">
+            <button type="button"
+              class="faq-q w-full flex justify-between items-center gap-4 text-left font-sans text-[0.98rem] font-bold text-ink bg-transparent border-0 px-[22px] py-5 cursor-pointer"
+              aria-expanded="false">
+              <span>Apakah sewa alat berat sudah termasuk BBM dan supir/operator?</span>
+              <span
+                class="shrink-0 w-[26px] h-[26px] grid place-items-center rounded-full bg-bg-light text-[1.1rem] font-bold transition duration-200 group-data-[open=true]:rotate-45 group-data-[open=true]:bg-brand-yellow"
+                aria-hidden="true">+</span>
+            </button>
+            <div
+              class="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 ease-in-out group-data-[open=true]:grid-rows-[1fr]">
+              <div class="overflow-hidden">
+                <p class="m-0 px-[22px] pb-5 text-muted text-[0.9rem]">
+                  Tarif sewa dapat menyesuaikan kebutuhan Anda — tersedia paket lengkap dengan
+                  BBM dan operator, maupun sewa unit saja untuk tenaga terlatih perusahaan Anda.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item group bg-white border border-line rounded-[10px] overflow-hidden" data-open="false">
+            <button type="button"
+              class="faq-q w-full flex justify-between items-center gap-4 text-left font-sans text-[0.98rem] font-bold text-ink bg-transparent border-0 px-[22px] py-5 cursor-pointer"
+              aria-expanded="false">
+              <span>Bagaimana penawaran jenis sewa harian dan bulanan?</span>
+              <span
+                class="shrink-0 w-[26px] h-[26px] grid place-items-center rounded-full bg-bg-light text-[1.1rem] font-bold transition duration-200 group-data-[open=true]:rotate-45 group-data-[open=true]:bg-brand-yellow"
+                aria-hidden="true">+</span>
+            </button>
+            <div
+              class="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 ease-in-out group-data-[open=true]:grid-rows-[1fr]">
+              <div class="overflow-hidden">
+                <p class="m-0 px-[22px] pb-5 text-muted text-[0.9rem]">
+                  Tersedia pilihan sewa harian maupun bulanan dengan harga yang lebih
+                  kompetitif untuk durasi panjang. Tim kami akan membantu menghitung estimasi
+                  biaya sesuai jadwal proyek Anda.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item group bg-white border border-line rounded-[10px] overflow-hidden" data-open="false">
+            <button type="button"
+              class="faq-q w-full flex justify-between items-center gap-4 text-left font-sans text-[0.98rem] font-bold text-ink bg-transparent border-0 px-[22px] py-5 cursor-pointer"
+              aria-expanded="false">
+              <span>Apakah tersedia faktur pajak PPN untuk perusahaan?</span>
+              <span
+                class="shrink-0 w-[26px] h-[26px] grid place-items-center rounded-full bg-bg-light text-[1.1rem] font-bold transition duration-200 group-data-[open=true]:rotate-45 group-data-[open=true]:bg-brand-yellow"
+                aria-hidden="true">+</span>
+            </button>
+            <div
+              class="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 ease-in-out group-data-[open=true]:grid-rows-[1fr]">
+              <div class="overflow-hidden">
+                <p class="m-0 px-[22px] pb-5 text-muted text-[0.9rem]">
+                  Ya. PT Cakra Bumi Perkasa dapat menerbitkan faktur pajak, invoice,
+                  serta dokumen kontrak resmi untuk kebutuhan administrasi perusahaan.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ KONTAK ============ -->
+  <section id="kontak" class="contact-section">
+    <div class="contact-inner">
+      <div class="contact-copy">
+        <span class="section-kicker">Mari Berdiskusi</span>
+        <h2>Siap Mendukung Kebutuhan Proyek Anda</h2>
+        <p>Ceritakan kebutuhan alat dan jadwal proyek Anda. Tim kami siap membantu menyiapkan penawaran yang sesuai.</p>
+        <a class="contact-primary" href="https://wa.me/6287814110611?text=Halo%20PT%20Cakra%20Bumi%20Perkasa%2C%20saya%20ingin%20berdiskusi%20mengenai%20kebutuhan%20proyek."
+          target="_blank" rel="noopener">Konsultasi via WhatsApp <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="contact-details">
+        <a href="https://wa.me/6287814110611" target="_blank" rel="noopener">
+          <span class="contact-label">TELEPON / WHATSAPP</span>
+          <strong>+62 878-1411-0611</strong>
+        </a>
+        <a href="mailto:bioantariksa30@gmail.com">
+          <span class="contact-label">EMAIL</span>
+          <strong>bioantariksa30@gmail.com</strong>
+        </a>
+        <div>
+          <span class="contact-label">ALAMAT</span>
+          <strong>Jl. Raya Serang - jakarta Kp. gorda RT/RW. 003/003 No. 24 Kec. Kibin</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="footer" class="bg-navy-900 text-[#cdd8e8] pt-[60px] pb-[26px]">
+    <div
+      class="footer-main w-full max-w-[1180px] mx-auto px-5 grid grid-cols-1 md:grid-cols-[1.4fr_1fr] gap-7 md:gap-10 pb-[34px] border-b border-white/10">
+      <div class="footer-brand">
+        <div class="flex items-center gap-3">
+          <img src="./src/img/logo-cakra-bumi-perkasa.jpg" alt="Logo PT Cakra Bumi Perkasa"
+            class="w-12 h-12 shrink-0 rounded-full bg-white object-contain p-0.5 ring-2 ring-brand-yellow/60">
+          <span class="flex flex-col leading-[1.15] text-white">
+            <strong class="text-[0.95rem] font-extrabold tracking-[0.01em]">PT CAKRA BUMI PERKASA</strong>
+            <small class="text-[0.65rem] text-[#9fb0c8] tracking-[0.06em] uppercase">HEAVY EQUIPMENT &amp; CONSTRUCTION
+              SERVICES</small>
+          </span>
+        </div>
+        <p class="mt-[18px] mb-0 text-[#9fb0c8] text-[0.9rem] max-w-[34ch]">Konstruksi Berdiri Kokoh, Dibangun dengan
+          Integritas.</p>
+      </div>
+
+      <div class="footer-contact">
+        <h4 class="text-white text-base m-0 mb-4 font-bold">Hubungi Kami</h4>
+        <a class="flex items-center gap-2.5 text-[#cdd8e8] text-[0.9rem] py-1.5 transition-colors duration-200 hover:text-brand-yellow"
+          href="https://wa.me/6287814110611?text=Halo%20PT%20Cakra%20Bumi%20Perkasa%2C%20saya%20ingin%20sewa%20alat%20berat."
+          target="_blank" rel="noopener">
+          <span class="text-base" aria-hidden="true">💬</span> WhatsApp: +62 878-1411-0611
+        </a>
+        <a class="flex items-center gap-2.5 text-[#cdd8e8] text-[0.9rem] py-1.5 transition-colors duration-200 hover:text-brand-yellow"
+          href="mailto:bioantariksa30@gmail.com?subject=Permintaan%20Sewa%20Alat%20Berat%20-%20PT%20Cakra%20Bumi%20Perkasa">
+          <span class="text-base" aria-hidden="true">✉️</span> bioantariksa30@gmail.com
+        </a>
+        <p class="flex items-center gap-2.5 text-[#cdd8e8] text-[0.9rem] py-1.5 m-0">
+          <span class="text-base" aria-hidden="true">📍</span> Jl. Raya Serang - jakarta Kp. gorda RT/RW. 003/003 No. 24 Kec. Kibin
+        </p>
+
+        <div class="flex flex-wrap gap-3 mt-5">
+          <a class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full font-bold text-[0.88rem] bg-brand-yellow text-navy-900 shadow-wa-btn transition duration-150 hover:-translate-y-0.5 hover:bg-brand-yellow-dark"
+            href="https://wa.me/6287814110611?text=Halo%20PT%20Cakra%20Bumi%20Perkasa%2C%20saya%20ingin%20konsultasi%20sewa%20alat%20berat."
+            target="_blank" rel="noopener">
+            Chat WhatsApp
+          </a>
+          <a class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full font-bold text-[0.88rem] border border-white/30 text-white transition duration-150 hover:-translate-y-0.5 hover:bg-white/10"
+            href="mailto:bioantariksa30@gmail.com?subject=Permintaan%20Penawaran%20Alat%20Berat">
+            Kirim Email
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+          <h4 class="text-white text-base m-0 mb-4 font-bold">Navigasi Cepat</h4>
+          <a href="#beranda">Beranda</a>
+          <a href="#tentang-kami">Tentang Kami</a>
+          <a href="#katalog">Katalog Alat</a>
+          <a href="#sewa">Kualitas Armada</a>
+          <a href="#layanan">Layanan</a>
+          <a href="#keunggulan">Keunggulan</a>
+          <a href="#faq">FAQ</a>
+      </div>
+    </div>
+
+    <div
+      class="w-full max-w-[1180px] mx-auto px-5 flex flex-col md:flex-row justify-between flex-wrap gap-2 pt-[22px] text-[0.8rem] text-[#7b8ba3]">
+      <p class="m-0">© 2026 PT Cakra Bumi Perkasa. Seluruh hak cipta dilindungi.</p>
+      <p class="m-0">Konstruksi Berdiri Kokoh · Dibangun dengan Integritas</p>
+    </div>
+  </footer>
+
+  <a class="back-to-top" href="#beranda" aria-label="Kembali ke atas" title="Kembali ke atas">↑</a>
+
+  <!-- Tombol WhatsApp mengambang -->
+  <a class="fixed right-5 bottom-5 z-[60] w-14 h-14 grid place-items-center rounded-full bg-[#25d366] text-white shadow-wa-float transition-transform duration-200 hover:scale-[1.08]"
+    href="https://wa.me/6287814110611?text=Halo%20PT%20Cakra%20Bumi%20Perkasa%2C%20saya%20ingin%20bertanya%20soal%20sewa%20alat%20berat."
+    target="_blank" rel="noopener" aria-label="Chat WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+      <path fill="currentColor"
+        d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.82 8.24c0 4.54-3.7 8.24-8.25 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.39c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.2 8.2 0 0 1 2.42 5.82Z">
+      </path>
+    </svg>
+  </a>
+
+  <script src="./src/js/script.js"></script>
+</body>
+
+</html>

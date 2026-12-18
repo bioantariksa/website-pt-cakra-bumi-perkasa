@@ -1,0 +1,18 @@
+{
+  "name": "pt-cakra-bumi-perkasa",
+  "version": "1.0.0",
+  "description": "Website PT Cakra Bumi Perkasa — Heavy Equipment & Construction Services dengan Tailwind CSS",
+  "main": "src/js/script.js",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "build": "npx @tailwindcss/cli -i ./src/css/input.css -o ./dist/output.css --minify"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
